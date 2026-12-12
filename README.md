@@ -4,7 +4,7 @@
 
 Проектирую отказоустойчивые AI-пайплайны «под ключ»: от локального инференса на собственной **RTX 3090** (LM Studio, Ollama, ComfyUI) и self-hosted **n8n** до автономных Telegram-агентов (Telethon / MTProto), интеграций через **MCP**, IoT-устройств на **ESP32-S3** и игровых систем на **Godot 4**.
 
-🌐 **Сайт и блог «Лаборатория»:** [LancerLab](http://lancer0076.keenetic.pro:8081/)  
+🌐 **Сайт и блог «Лаборатория»:** [LancerLab](https://lancerlab.dev/)  
 ✈️ **Telegram:** [@Lancer0076](https://t.me/Lancer0076)  
 ✉️ **Email:** `lancer454@gmail.com`
 
